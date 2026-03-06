@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+/*centralizar o site*/
+.container {
+  width: 100%;
+  margin: auto;
+}
+
+
+.conteudo {
+  display: flex; /*ativa o flexbox*/
+}
+/*não apagar*/
+nav {  
+  width: 20%;
+  background-color:#93bf85;
+  color:antiquewhite;
+}
+
+main {
+  width: 80%;
+  background-color:#61a152;
+  display: flex;
+}
+/*rodape*/
+footer {
+  background-color:#3c7b2f;
+  color:black;
+  text-align: center;
+}
+
+header,
+nav,
+main,
+footer {
+  padding: 20px;
+}
+
+section{
+    background-color:#61a152;
+    padding: 10px;
+    width: 80%;
+    text-align: justify;
+}
+
+
+
+header .titulo{
+    background-color:#3c7b2f;
+    padding: 20px;
+    width:70%;
+}
+
+header .logo img{
+    width:100%;
+}
